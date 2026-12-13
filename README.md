@@ -1,4 +1,4 @@
-# TMP36 Temperature Alert System 🌡️
+# TMP36 Temperature Alert System 
 
 ## Project Overview
 The TMP36 Temperature Alert System is an Arduino-based project that monitors temperature using a TMP36 analog temperature sensor. It displays real-time temperature readings through the Serial Monitor and activates an LED when the temperature exceeds a predefined threshold.
